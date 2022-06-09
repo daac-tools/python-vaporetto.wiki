@@ -1,1 +1,1 @@
-Welcome to the python-vaporetto wiki!
+[[Speed Comparison]]
