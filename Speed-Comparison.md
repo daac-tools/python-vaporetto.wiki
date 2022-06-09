@@ -6,7 +6,7 @@ We compared the following softwares:
 
 * [Mykytea-python](https://github.com/chezou/Mykytea-python) (v0.1.7)
 * [python-vaporetto](https://github.com/legalforce-research/python-vaporetto) (v0.1.0)
-* [SudachiPy](https://github.com/WorksApplications/sudachi.rs) (v0.6.3)
+* [SudachiPy](https://github.com/WorksApplications/sudachi.rs/tree/develop/python) (v0.6.3)
 
 For python-vaporetto and Mykytea-python, we used the compact SVM model based on BCCWJ and UniDic downloaded from [KyTea Models](http://www.phontron.com/kytea/model.html) page.
 For SudachiPy, we used SudachiDict-core 20220519 based on UniDic and used both "a" and "c" modes.
