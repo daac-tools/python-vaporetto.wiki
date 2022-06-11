@@ -28,7 +28,7 @@ The benchmark code can be found [here](https://github.com/legalforce-research/py
 | Tool Name        | Counting [ms] | STD | Concatenating [ms] |   STD | To String [ms] | STD |
 | ---------------- | -------------:| ---:| ------------------:| -----:| --------------:| ---:|
 | Mykytea-python   |          883. |  3. |             2,227. |  105. |           ---- |     |
-| python-vaporetto |          177. |  0. |               424. |    3. |           166. |  0. |
+| python-vaporetto |      **177.** |  0. |           **424.** |    3. |       **166.** |  0. |
 |                  |               |     |                    |       |                |     |
 | mecab-python3    |          ---- |     |               ---- |       |           207. |  7. |
 |                  |               |     |                    |       |                |     |
