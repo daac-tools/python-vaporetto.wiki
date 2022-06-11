@@ -5,7 +5,7 @@ This wiki shows the analysis speed of python-vaporetto and other tokenizers and 
 We compared the following softwares:
 
 * [Mykytea-python](https://github.com/chezou/Mykytea-python) (v0.1.7)
-* [python-vaporetto](https://github.com/daac-tools/python-vaporetto) (v0.1.0)
+* [python-vaporetto](https://github.com/daac-tools/python-vaporetto) (v0.1.1)
 * [mecab-python3](https://github.com/SamuraiT/mecab-python3) (v1.0.5)
 * [SudachiPy](https://github.com/WorksApplications/sudachi.rs/tree/develop/python) (v0.6.3)
 
